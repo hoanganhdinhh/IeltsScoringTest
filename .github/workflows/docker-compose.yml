@@ -1,0 +1,10 @@
+services:
+  ielts-scoring-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ielts-scoring-api:latest
+    container_name: ielts-scoring-api
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
