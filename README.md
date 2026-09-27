@@ -10,4 +10,7 @@ How to run api
 4. python train_model.py
 
 5. python app.py                                                                                                                                                                                           
-                                                                                         
+
+Warning
+If api is not run, we can use this:
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "c:\Users\dinhn\OneDrive\Máy tính\Ielts\venv\Scripts\Activate.ps1")                                                    
