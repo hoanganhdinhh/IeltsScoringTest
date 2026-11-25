@@ -51,33 +51,24 @@ Provide basic usage instructions, code examples, or screenshots/GIFs of the app 
 
 ## Project Structure
 ```text
-IeltsWeb/
-├── public/                  # Public assets and shared icons
-├── server/                  # Node.js backend and speaking services
-│   ├── index.js
-│   └── speaking.js
-├── src/
-│   ├── assets/              # Images and other application assets
-│   ├── components/          # Shared UI components and route guards
-│   ├── context/             # Authentication, database, and history contexts
-│   ├── data/                # Game and writing-topic data
-│   ├── games/               # IELTS mini-games and game data
-│   ├── layouts/             # Admin and user page layouts
-│   ├── pages/               # Landing, authentication, user, and admin pages
-│   ├── routes/              # Application route configuration
-│   ├── services/            # API and service-layer logic
-│   ├── utils/               # Shared utility functions
-│   ├── App.jsx              # Root React component
-│   ├── firebase.jsx         # Firebase configuration
-│   ├── index.css            # Global styles
-│   └── main.jsx             # Application entry point
-├── docs/                    # Project documentation
-├── uploads/                 # Uploaded application files
-├── .env.example             # Environment variable template
-├── index.html               # Vite HTML entry point
-├── package.json              # Dependencies and npm scripts
-├── tailwind.config.js       # Tailwind CSS configuration
-└── vite.config.js           # Vite configuration
+IeltsScoringTest/
+├── backend/
+│   ├── app.py               # Flask API and scoring endpoints
+│   ├── features.py          # Linguistic feature extractor
+│   ├── rubric_scorer.py     # IELTS rubric and feedback logic
+│   ├── train_model.py       # Training pipeline for the XGBoost model
+│   ├── requirements.txt     # Python dependencies
+│   └── models/
+│       └── xgb_ielts_model.pkl
+├── data/
+│   └── ielts_writing_dataset.csv
+├── .github/
+│   └── workflows/
+│       └── docker-ci-cd.yml # Docker build, smoke test, and image push
+├── .dockerignore
+├── Dockerfile               # Flask API container image
+├── docker-compose.yml       # Docker Compose service configuration
+└── README.md
 ```
 
 ## Contributing
