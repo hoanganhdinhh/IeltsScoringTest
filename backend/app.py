@@ -9,7 +9,7 @@ from rubric_scorer import score_by_rubric, round_band
 MODEL_PATH = "models/xgb_ielts_model.pkl"
 
 app = Flask(__name__)
-CORS(app)
+CORS(app, origins=["https://ieltsapi.hoanganh.cloud"])
 
 model = joblib.load(MODEL_PATH)
 
